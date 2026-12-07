@@ -42,9 +42,34 @@
   "cms": {
     "adminPage": "admin",
     "hide": [
-      "hero"
+      "look",
+      "brand",
+      "menu",
+      "clients",
+      "stats",
+      "work",
+      "process",
+      "team",
+      "testimonials",
+      "pricing",
+      "video",
+      "wall",
+      "static-pages",
+      "selling",
+      "payments",
+      "warranty",
+      "emails",
+      "features",
+      "festival",
+      "languages",
+      "analytics",
+      "warranty-records"
     ],
-    "pkg": "default"
+    "pkg": "default",
+    "themes": {
+      "mode": "current",
+      "list": []
+    }
   },
   "brand": {
     "name": "Picaffectz",
@@ -637,7 +662,33 @@
       "adminfeat": {
         "def": "basic",
         "tier": {
-          "hero": "ultimate"
+          "static-pages": "off",
+          "customEngine": "off",
+          "legal": "basic",
+          "forms": "basic",
+          "enquiries": "basic",
+          "warranty-records": "pro",
+          "emails": "pro",
+          "selling": "pro",
+          "payments": "pro",
+          "look": "pro",
+          "brand": "pro"
+        },
+        "themeList": {
+          "pro": [
+            "biz-meridian",
+            "biz-harbor",
+            "biz-summit"
+          ],
+          "ultimate": [
+            "biz-ui-immersive-catering",
+            "biz-nimbus",
+            "biz-pz-haven-and-hearth",
+            "biz-aperture",
+            "biz-polar",
+            "biz-pz-textile-house",
+            "biz-ui-glass-bakery"
+          ]
         }
       }
     }
