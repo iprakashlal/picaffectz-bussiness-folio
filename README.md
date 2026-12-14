@@ -1,4 +1,4 @@
-# Business website
+# Professional portfolio website
 
 Made with Site Studio. A professional website for a company, agency, firm or practice, with its own content manager.
 

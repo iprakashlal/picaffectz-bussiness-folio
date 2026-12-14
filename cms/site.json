@@ -3,11 +3,11 @@
   "name": "Picaffectz",
   "version": 64,
   "admin": "studio.html",
-  "exportedAt": "2026-12-13T12:16:25.480Z",
+  "exportedAt": "2026-12-14T13:02:01.959Z",
   "generator": "Site Studio",
   "studioBuild": {
-    "id": "5c708c4",
-    "at": "2026-12-13T11:13:47.087Z"
+    "id": "cd9e235",
+    "at": "2026-12-14T10:55:55.226Z"
   },
   "badge": "nrt36y",
   "menu": {
@@ -364,5 +364,5 @@
     ]
   },
   "menuV": "8fuo1j",
-  "pdV": "14r7qhf"
+  "pdV": "1bzrb4v"
 }
