@@ -71,7 +71,8 @@
       "warranty-records",
       "client-docs",
       "people",
-      "backup"
+      "backup",
+      "activity"
     ],
     "pkg": "default",
     "themes": {
