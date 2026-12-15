@@ -665,10 +665,10 @@ function setIcon() {
 /* Features (assets/addons.js): chat button, badge, custom code and the custom API for form entries. */
 let adP;
 function addons() {
-  const A = C.addons || {}, any = (A.chat && A.chat.on) || (A.badge && A.badge.on) || (A.api && A.api.on) || (A.code || []).some((x) => x && x.on !== false && x.code);
+  const A = C.addons || {}, any = (A.chat && A.chat.on) || (A.badge && A.badge.on) || (A.api && A.api.on) || (A.code || []).some((x) => x && x.on !== false && x.code) || (A.picachat && A.picachat.on);
   if (!any && !window.SiteAddons) return;
   (adP ||= new Promise((ok, no) => { if (window.SiteAddons) return ok(); const s = document.createElement("script"); s.src = "assets/addons.js"; s.onload = () => ok(); s.onerror = no; document.head.appendChild(s); }))
-    .then(() => window.SiteAddons.mount(C, { preview: PREVIEW, home: PAGE === "home", site: C.brand.name })).catch(() => {});
+    .then(() => window.SiteAddons.mount(C, { preview: PREVIEW, home: PAGE === "home", site: C.brand.name, kind: "business" })).catch(() => {});
 }
 /* Festival overlay (assets/festival.js): greetings on India's festivals, when the Studio offered it to this site. */
 let fsP;
