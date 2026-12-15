@@ -67,12 +67,16 @@
       "x-brandkit",
       "x-github",
       "x-zip",
+      "x-picachat-flows",
+      "x-picachat-live",
+      "x-picachat-brand",
       "analytics",
       "warranty-records",
       "client-docs",
       "people",
       "backup",
-      "activity"
+      "activity",
+      "picachat"
     ],
     "pkg": "default",
     "themes": {
