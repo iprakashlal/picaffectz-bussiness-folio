@@ -1,13 +1,13 @@
 {
   "template": "business",
   "name": "Picaffectz",
-  "version": 68,
+  "version": 69,
   "admin": "studio.html",
-  "exportedAt": "2026-12-17T17:01:02.184Z",
+  "exportedAt": "2026-12-17T21:04:22.496Z",
   "generator": "Site Studio",
   "studioBuild": {
-    "id": "06ed10c",
-    "at": "2026-12-17T09:04:18.458Z"
+    "id": "9fc02e4",
+    "at": "2026-12-17T17:42:54.476Z"
   },
   "badge": "nrt36y",
   "menu": {
